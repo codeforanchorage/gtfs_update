@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email,feed_contact_url
+Municipality of Anchorage,http://www.muni.org/Departments/transit/PeopleMover/Pages/default.aspx,en,20251002,20271231,20260318_1,TransitCustomerService@anchorageak.gov,

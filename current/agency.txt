@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
+0,Municipality of Anchorage People Mover,http://www.muni.org/Departments/transit/PeopleMover/Pages/default.aspx,America/Anchorage,en,907 343-6543,http://www.muni.org/Departments/transit/PeopleMover/Pages/mapsandstops.aspx,TransitCustomerService@anchorageak.gov
