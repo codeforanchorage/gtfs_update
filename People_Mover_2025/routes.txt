@@ -1,7 +1,7 @@
 route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color,route_sort_order
 10,0,"10","Northern Lights",,3,,e41a1c,000000,10
-11,0,"11","Senior Center",,3,,4daf4a,000000,11
-20,0,"20","Mountain View",,3,,e41a1c,000000,20
+11,0,"11","Senior Center",,3,,4daf4a,080808,11
+20,0,"20","Mountain View",,3,,e41a1c,080808,20
 25,0,"25","Tudor",,3,,377eb8,ffffff,25
 30,0,"30","Debarr",,3,,e41a1c,000000,30
 31,0,"31","Northeast",,3,,377eb8,ffffff,31
