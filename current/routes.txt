@@ -10,6 +10,6 @@ route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_
 41,0,"41","Government Hill",,3,,377eb8,ffffff,41
 51,0,"51","Centennial Village",,3,,377eb8,ffffff,51
 55,0,"55","Lake Otis",,3,,377eb8,ffffff,55
-65,0,"65","Spenard-Airport-Jewel Lake-Dimond",,3,,377eb8,ffffff,65
+65,0,"65","Airport-JWL LK-SPNRD",,3,,377eb8,ffffff,65
 85,0,"85","Old Seward-West Anc",,3,,4daf4a,ffffff,85
 92,0,"92","Eagle River",,3,,c49800,000000,92
